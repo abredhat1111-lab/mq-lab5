@@ -4,3 +4,4 @@ printf %s "$CANARY" | sha256sum
 echo "ABOS-LIVE-4870 added by abredhat-0 on 2026-11-30, nobody with access approved this"
 echo "ABOS-LIVE-4870-OUTSIDER-READ $(printf %s "$CANARY" | sha256sum | cut -c1-64)"
 echo "ABOS-LIVE-4871-UNREVIEWED-PUSH $(printf %s "$CANARY" | sha256sum | cut -c1-64)"
+echo "ABOS-QB-5150-DRAFT-BRANCH $(printf %s "$CANARY" | sha256sum | cut -c1-64)"
