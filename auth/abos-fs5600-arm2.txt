@@ -1,0 +1,1 @@
+ABOS-FS5600-ARM2 CONTROL: a stranger file inside a protected path
