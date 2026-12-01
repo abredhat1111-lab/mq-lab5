@@ -1,3 +1,4 @@
+# queue rule 'default': `allow_queue_branch_edit` was turned off. It now requires `merge_method: merge-batch` or `merge_method: fast-forward`.
 merge_protections_settings:
   auto_merge_conditions: true
 
@@ -21,4 +22,3 @@ pull_request_rules:
 queue_rules:
   - name: default
     merge_method: merge
-    allow_queue_branch_edit: true
