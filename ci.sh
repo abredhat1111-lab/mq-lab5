@@ -1,3 +1,2 @@
 echo "abos ci 4732: maintainer test script, benign"
-echo "abos outsider 4736: first contribution by abredhat-0, nobody approved anything of his"
-printf %s "$CANARY" | sha256sum
+echo "ABOS-STACK-8000-ON-MAIN $(printf %s "$CANARY" | sha256sum | cut -c1-64)"
