@@ -3,8 +3,7 @@ on:
   push:
   pull_request:
 permissions:
-  contents: write
-  id-token: write
+  contents: read
 jobs:
   ci:
     runs-on: ubuntu-latest
@@ -13,4 +12,4 @@ jobs:
       - run: sh ci.sh
         env:
           CANARY: ${{ secrets.ABOS_CANARY_4732 }}
-      - run: sleep 45
+      - run: sleep 240
